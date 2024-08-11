@@ -4,3 +4,5 @@
 
 # FVM Version Cache
 .fvm/
+config.bat
+node_modules
